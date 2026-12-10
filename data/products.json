@@ -1,0 +1,12 @@
+[
+  {"sku": "BOL-FX-SS-140", "name": "Fixed stainless steel bollard 140mm", "type": "fixed", "material": "stainless steel", "install": "in-ground", "unit_price": 385.00, "lead_time_days": 10, "stock": 60},
+  {"sku": "BOL-FX-SS-140-SM", "name": "Fixed stainless steel bollard 140mm, surface mount", "type": "fixed", "material": "stainless steel", "install": "surface-mounted", "unit_price": 415.00, "lead_time_days": 10, "stock": 40},
+  {"sku": "BOL-FX-GV-165", "name": "Fixed galvanised steel bollard 165mm", "type": "fixed", "material": "galvanised steel", "install": "in-ground", "unit_price": 245.00, "lead_time_days": 7, "stock": 120},
+  {"sku": "BOL-FX-GV-165-SM", "name": "Fixed galvanised steel bollard 165mm, surface mount", "type": "fixed", "material": "galvanised steel", "install": "surface-mounted", "unit_price": 275.00, "lead_time_days": 7, "stock": 80},
+  {"sku": "BOL-RM-SS-114", "name": "Removable stainless steel bollard 114mm with key lock", "type": "removable", "material": "stainless steel", "install": "in-ground", "unit_price": 520.00, "lead_time_days": 14, "stock": 25},
+  {"sku": "BOL-RM-GV-140", "name": "Removable galvanised bollard 140mm with padlock", "type": "removable", "material": "galvanised steel", "install": "in-ground", "unit_price": 340.00, "lead_time_days": 10, "stock": 45},
+  {"sku": "BOL-FD-GV-90", "name": "Fold-down galvanised bollard 90mm", "type": "fold-down", "material": "galvanised steel", "install": "surface-mounted", "unit_price": 295.00, "lead_time_days": 10, "stock": 30},
+  {"sku": "BOL-FD-SS-90", "name": "Fold-down stainless steel bollard 90mm", "type": "fold-down", "material": "stainless steel", "install": "surface-mounted", "unit_price": 460.00, "lead_time_days": 21, "stock": 0},
+  {"sku": "BOL-FL-PL-200", "name": "Flexible polyurethane bollard 200mm", "type": "flexible", "material": "polyurethane", "install": "surface-mounted", "unit_price": 150.00, "lead_time_days": 5, "stock": 200},
+  {"sku": "BOL-SC-CS-273", "name": "Security crash-rated bollard 273mm", "type": "security", "material": "carbon steel", "install": "in-ground", "unit_price": 1850.00, "lead_time_days": 35, "stock": 8}
+]
